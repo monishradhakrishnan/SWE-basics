@@ -1,0 +1,50 @@
+.header {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  padding: 28px 20px 24px;
+  box-shadow: 0 2px 12px rgba(99, 102, 241, 0.18);
+}
+
+.inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  margin: 6px 0 18px;
+  color: #c7d2fe;
+  font-size: 14px;
+}
+
+.progressRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.progressTrack {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 99px;
+  height: 8px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: #a5f3fc;
+  border-radius: 99px;
+  transition: width 0.4s ease;
+}
+
+.progressLabel {
+  font-size: 13px;
+  color: #c7d2fe;
+  white-space: nowrap;
+}
